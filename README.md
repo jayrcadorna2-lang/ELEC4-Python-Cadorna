@@ -1,106 +1,71 @@
-# ELEC4 - Python Programming
+# ELEC3 - Node.js Programming
 
 **Student Name:** Jay-R Cadorna  
 **Section:** IV-BSIT-A  
-**Course:** ELEC4 - Python Programming
+**Course:** ELEC3 - Node.js Programming
 
 ## Repository Description
 
-This repository contains my Python programming activities for ELEC4. It includes basic Python programming, modules, file handling, exception handling, recursion, classes, and inheritance.
+This repository contains my Node.js programming activities for ELEC3. It includes basic Node.js setup, calculator operations, file management, server creation, API development, and middleware.
 
 The activities are divided into two sets.
 
-## Set 1 - Basic Python Activities
+## Set 1 - Basic Node.js Activities
 
 **Branch:** `set-1`
 
 | Activity | Description | Folder |
 |---|---|---|
-| P1 - Grade Calculator | Calculates student grades. | [Open P1](set1/p1/) |
-| P2 - Python Modules | Uses modules and functions. | [Open P2](set1/p2/) |
-| P3 - Student Record Manager | Manages student records. | [Open P3](set1/p3/) |
-| P4 - Exception Handling | Handles errors and invalid inputs. | [Open P4](set1/p4/) |
+| N1 - Node.js Setup | Introduces Node.js and its basic setup. | [Open N1](set1/n1-setup/) |
+| N2 - Calculator | Performs basic calculator operations. | [Open N2](set1/n2-calculator/) |
+| N3 - File Manager | Demonstrates file management using Node.js. | [Open N3](set1/n3-file-manager/) |
 
-## Set 2 - Advanced Python Activities
+## Set 2 - Advanced Node.js Activities
 
 **Branch:** `set-2`
 
 | Activity | Description | Folder |
 |---|---|---|
-| P5 - File System | Stores and manages student records. | [Open P5](set2/p5/) |
-| P6 - Recursion | Uses recursive functions. | [Open P6](set2/p6/) |
-| P7 - Classes and Objects | Demonstrates object-oriented programming. | [Open P7](set2/p7/) |
-| P8 - Inheritance | Demonstrates inheritance in Python. | [Open P8](set2/p8/) |
+| N4 - Server | Creates a basic server using Node.js. | [Open N4](set2/n4-server/) |
+| N5 - API | Demonstrates API development using Node.js. | [Open N5](set2/n5-api/) |
+| N6 - Middleware | Demonstrates the use of middleware in Node.js. | [Open N6](set2/n6-middleware/) |
 
 ## How to Run the Activities
 
-1. Install Python from https://www.python.org/downloads/
-2. Clone the repository:
+1. Install Node.js from https://nodejs.org/
+2. Clone this repository.
+3. Open the project folder using VS Code.
+4. Navigate to the activity folder.
+5. Run the JavaScript file using:
 
 ```bash
-git clone https://github.com/jayrcadorna2-lang/ELEC4-Python-Cadorna.git
+node filename.js
 ```
 
-3. Open the repository folder:
+Replace `filename.js` with the actual filename of the activity.
+
+If an activity requires dependencies, install them using:
 
 ```bash
-cd ELEC4-Python-Cadorna
-```
-
-4. Switch to the branch you want to use:
-
-**Set 1:**
-```bash
-git switch set-1
-```
-
-**Set 2:**
-```bash
-git switch set-2
-```
-
-5. Run the activities:
-
-**Set 1:**
-```bash
-python set1/p1/p1_grade_calculator.py
-python set1/p2/p2_main.py
-python set1/p3/p3_record_manager.py
-python set1/p4/p4_exceptions.py
-```
-
-**Set 2:**
-```bash
-python set2/p5/p5_file_system.py
-python set2/p6/p6_recursion.py
-python set2/p7/p7_classes.py
-python set2/p8/p8_inheritance.py
+npm install
 ```
 
 ## Screenshots
 
-Each activity has its own screenshots folder containing the program outputs.
+### Set 1
+- [N1 Screenshots](set1/n1-setup/screenshots/)
+- [N2 Screenshots](set1/n2-calculator/screenshots/)
+- [N3 Screenshots](set1/n3-file-manager/screenshots/)
 
-**Set 1:**
-- [P1 Screenshots](set1/p1/screenshots/)
-- [P2 Screenshots](set1/p2/screenshots/)
-- [P3 Screenshots](set1/p3/screenshots/)
-- [P4 Screenshots](set1/p4/screenshots/)
-
-**Set 2:**
-- [P5 Screenshots](set2/p5/screenshots/)
-- [P6 Screenshots](set2/p6/screenshots/)
-- [P7 Screenshots](set2/p7/screenshots/)
-- [P8 Screenshots](set2/p8/screenshots/)
+### Set 2
+- [N4 Screenshots](set2/n4-server/screenshots/)
+- [N5 Screenshots](set2/n5-api/screenshots/)
+- [N6 Screenshots](set2/n6-middleware/screenshots/)
 
 ## Technologies Used
 
-- Python
+- Node.js
+- JavaScript
 - Visual Studio Code
 - Git
 - GitHub
-
----
-
-**Submitted by:** Jay-R Cadorna  
-**Course:** ELEC4 - Python Programming
